@@ -93,11 +93,11 @@ I enjoy building prediction apps, recommendation systems, dashboards, collaborat
 <div align="center">
 
 <a href="https://github.com/NismaK">
-  <img src="https://github-readme-stats-git-master-rickstaa.vercel.app/api?username=NismaK&show_icons=true&hide_border=true&bg_color=102A2A&title_color=D6B36A&text_color=F4EFE3&icon_color=8FC0A9&rank_icon=github" width="48%" alt="Nisma Kauser's GitHub statistics" />
+  <img src="https://github-stats-extended.vercel.app/api?username=NismaK&show_icons=true&hide_border=true&bg_color=102A2A&title_color=D6B36A&text_color=F4EFE3&icon_color=8FC0A9&rank_icon=github" width="48%" alt="GitHub statistics" />
 </a>
 
 <a href="https://github.com/NismaK">
-  <img src="https://github-readme-stats-git-master-rickstaa.vercel.app/api/top-langs/?username=NismaK&layout=compact&hide_border=true&bg_color=102A2A&title_color=D6B36A&text_color=F4EFE3&langs_count=8" width="42%" alt="Nisma Kauser's top languages" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=NismaK&layout=compact&hide_border=true&bg_color=102A2A&title_color=D6B36A&text_color=F4EFE3&langs_count=8" width="42%" alt="Top languages" />
 </a>
 
 <br />
